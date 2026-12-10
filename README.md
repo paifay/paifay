@@ -1,6 +1,6 @@
 # Skyfay
 
-Tips hemat kuota & paket data murah AXIS/by.U dari Serang.
+Tips hemat kuota & paket data murah AXIS/by.U.
 Satu tips praktis tiap hari, tanpa ribet — biar kuotamu awet.
 
 **Ikuti Skyfay:**
