@@ -11,7 +11,7 @@ Satu tips praktis tiap hari, tanpa ribet — biar kuotamu awet.
 
 - Instagram: https://www.instagram.com/skyfay906/
 
-- YouTube: https://www.youtube.com/@skyfay.serang
+- YouTube: https://www.youtube.com/@skyfay906
 
 - Situs & kalkulator harga per GB: https://paifay.github.io/
 
