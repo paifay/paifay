@@ -9,7 +9,7 @@ Satu tips praktis tiap hari, tanpa ribet — biar kuotamu awet.
 
 - Facebook: https://www.facebook.com/ka.pay.18
 
-- Instagram: https://www.instagram.com/skyfayserang/
+- Instagram: https://www.instagram.com/skyfay906/
 
 - YouTube: https://www.youtube.com/@skyfay.serang
 
